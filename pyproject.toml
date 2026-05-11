@@ -1,0 +1,23 @@
+[project]
+name = "pdf-pipeline"
+version = "0.1.0"
+description = "Smart PDF reader with OCR routing"
+dependencies = [
+    "pymupdf",
+    "pdf2image",
+    "pytesseract",
+    "pillow",
+    "chromadb",
+    "sentence-transformers",
+    "google-generativeai",
+    "chromadb",
+    "python-ulid",
+    "groq",
+    "fastapi",
+    "uvicorn",
+    "python-dotenv"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

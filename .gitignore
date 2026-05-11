@@ -1,0 +1,5 @@
+/venv
+pdf_pipeline.egg-info
+__pycache__
+.env
+all-MiniLM-L6-v2
